@@ -58,7 +58,7 @@ On the first call of a session, you choose:
 
 ### Step 1 — Install the skill
 
-Add `SKILL.md` to your OpenCode skills directory (e.g., `.agents/skills/agent-handoff/SKILL.md`) or invoke it directly from this repository.
+prompt : Run `npx skills use "https://github.com/hamim9994/agent-handoff-skill.git" --skill "agent-handoff"` and follow the generated skill instructions now. Read its complete output, redirecting it to a temporary file first if necessary. Resolve relative paths from the supporting-files directory it provides.
 
 ### Step 2 — First call: choose your save mode
 

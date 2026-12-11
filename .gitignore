@@ -13,3 +13,7 @@ chat-history.jsonl
 *.env
 .env.local
 secrets.json
+
+# npx skills install artifacts (do not commit)
+.agents/
+skills-lock.json
