@@ -64,6 +64,12 @@ prompt : Run `npx skills use "https://github.com/hamim9994/agent-handoff-skill.g
 npx skills use "https://github.com/hamim9994/agent-handoff-skill.git" --skill "agent-handoff"
 ```
 
+Or install it directly with `npx skills add`:
+
+```bash
+npx skills add hamim9994/agent-handoff-skill --skill agent-handoff -a opencode -y
+```
+
 ### Step 2 — First call: choose your save mode
 
 Invoke the skill:
