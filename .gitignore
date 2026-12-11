@@ -1,0 +1,15 @@
+# Git
+.git/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chat log (generated at runtime — do not commit real logs)
+chat-history.jsonl
+
+# Secrets (never commit)
+*.env
+.env.local
+secrets.json

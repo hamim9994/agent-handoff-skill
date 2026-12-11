@@ -1,0 +1,6 @@
+# Chat history log (JSONL example)
+# One message per line. Buffer capped at 50 messages; oldest evicted first.
+# Never store secrets, tokens, or personal data.
+
+{"role":"user","content":"I want to publish the agent-handoff skill to GitHub and update it to save chats.","timestamp":"2026-12-11T22:00:00Z"}
+{"role":"assistant","content":"Plan created: rewrite SKILL.md, add bounded 50-message buffer, auto-save vs on-demand first-call prompt, publish to GitHub.","timestamp":"2026-12-11T22:05:00Z"}
