@@ -6,25 +6,25 @@ Conversation order is preserved: every user input is saved immediately followed 
 
 ## Compatible Agents
 
-This skill works with any agent that supports OpenCode-style skill files (plain Markdown `SKILL.md`):
+This skill is a plain Markdown `SKILL.md` file, so it works as instructions with any agent that can read skill files. Formatted install via `npx skills add -a <agent>` is confirmed for OpenCode only; other agents can read the `SKILL.md` directly.
 
-| Agent | Install flag | Notes |
-|-------|-------------|-------|
-| **OpenCode** | `-a opencode` | Native support. Installs to `.agents/skills/`. |
-| **Claude Code** | `-a claude-code` | Installs to `.claude/skills/`. |
-| **Codex** | `-a codex` | Plain Markdown skill, works directly. |
-| **GitHub Copilot** | `-a github-copilot` | Plain Markdown skill, works directly. |
-| **Antigravity (Agy)** | N/A | Plain Markdown skill, works directly. |
-| **Freebuff** | N/A | Plain Markdown skill, works directly. |
-| **ChatGPT** | N/A | Not an agent install — paste `chat-history.jsonl` into a new conversation to restore context. |
+| Agent | How to use | Notes |
+|-------|-----------|-------|
+| **OpenCode** | `npx skills add ... -a opencode -y` | Tested and confirmed. Installs to `.agents/skills/`. |
+| **Freebuff** | Read `SKILL.md` directly | Confirmed working — used successfully in Freebuff. |
+| **Antigravity (Agy)** | Read `SKILL.md` directly | Plain Markdown skill; works as agent instructions. |
+| **Claude Code** | `npx skills add ... -a claude-code -y` | Plain Markdown skill; install path may vary. |
+| **Codex** | Read `SKILL.md` directly | Plain Markdown skill; works as agent instructions. |
+| **GitHub Copilot** | Read `SKILL.md` directly | Plain Markdown skill; works as agent instructions. |
+| **ChatGPT** | Paste `chat-history.jsonl` | Not an agent install — paste the chat log into a new conversation to restore context. |
 
-Install example for any agent:
+Install example (OpenCode):
 
 ```bash
-npx skills add hamim9994/agent-handoff-skill --skill agent-handoff -a <agent-name> -y
+npx skills add hamim9994/agent-handoff-skill --skill agent-handoff -a opencode -y
 ```
 
-Replace `<agent-name>` with `opencode`, `claude-code`, `codex`, or `github-copilot`.
+For other agents, copy `SKILL.md` into your agent's skill directory or load it directly as instructions.
 
 ---
 
