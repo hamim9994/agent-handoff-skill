@@ -4,6 +4,28 @@ A lightweight OpenCode skill that keeps `HANDOFF.md` as a single source of truth
 
 Conversation order is preserved: every user input is saved immediately followed by the assistant response, so the back-and-forth flow stays intact. The skill **always asks for your confirmation (`y` / `n`)** before loading, saving, clearing, or exporting chats — nothing happens silently.
 
+## Compatible Agents
+
+This skill works with any agent that supports OpenCode-style skill files (plain Markdown `SKILL.md`):
+
+| Agent | Install flag | Notes |
+|-------|-------------|-------|
+| **OpenCode** | `-a opencode` | Native support. Installs to `.agents/skills/`. |
+| **Claude Code** | `-a claude-code` | Installs to `.claude/skills/`. |
+| **Codex** | `-a codex` | Plain Markdown skill, works directly. |
+| **GitHub Copilot** | `-a github-copilot` | Plain Markdown skill, works directly. |
+| **Antigravity (Agy)** | N/A | Plain Markdown skill, works directly. |
+| **Freebuff** | N/A | Plain Markdown skill, works directly. |
+| **ChatGPT** | N/A | Not an agent install — paste `chat-history.jsonl` into a new conversation to restore context. |
+
+Install example for any agent:
+
+```bash
+npx skills add hamim9994/agent-handoff-skill --skill agent-handoff -a <agent-name> -y
+```
+
+Replace `<agent-name>` with `opencode`, `claude-code`, `codex`, or `github-copilot`.
+
 ---
 
 ## How It Works
