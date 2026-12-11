@@ -60,6 +60,10 @@ On the first call of a session, you choose:
 
 prompt : Run `npx skills use "https://github.com/hamim9994/agent-handoff-skill.git" --skill "agent-handoff"` and follow the generated skill instructions now. Read its complete output, redirecting it to a temporary file first if necessary. Resolve relative paths from the supporting-files directory it provides.
 
+```bash
+npx skills use "https://github.com/hamim9994/agent-handoff-skill.git" --skill "agent-handoff"
+```
+
 ### Step 2 — First call: choose your save mode
 
 Invoke the skill:
